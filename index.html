@@ -8,7 +8,7 @@
 <meta content="{{NAME}} проводит таро-проверку, приворот на сближение и устранение порчи онлайн." name="description"/>
 <meta content="Поддержка и Таро-ритуал | Помощь онлайн" property="og:title"/>
 <meta content="{{NAME}} делает проверку, дает пошаговый план и сопровождает до результата." property="og:description"/>
-<meta content="https://raw.githubusercontent.com/antomimpuls/tarologprizma.ru/main/Screenshot_26.png" property="og:image"/>
+<meta content="https://tarologprizma.ru/photo-1f12cb7b45d44c0b919fe4716f8d0bd5.jpg" property="og:image"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&amp;family=Lora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <script>
 const SITE_SETTINGS = {
@@ -24,7 +24,7 @@ const SITE_SETTINGS = {
   'telegramEnabled': 1,
   'telegramNickname': 'Lidya_00',
   'yandexMetrikaId': '112714012',
-  'psychicImageURL': 'https://raw.githubusercontent.com/antomimpuls/tarologprizma.ru/main/Screenshot_26.png',
+  'psychicImageURL': 'https://tarologprizma.ru/photo-1f12cb7b45d44c0b919fe4716f8d0bd5.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
   'responseTime': '5 минут',
   'metrikaMessengerVisible': false
@@ -603,6 +603,11 @@ h1{background:linear-gradient(135deg,#ffffff,#10b981 50%,#059669);-webkit-backgr
 .contact-intent-content,.age-modal-content{background:linear-gradient(135deg,rgba(6,12,28,.98),rgba(16,24,45,.95))!important;border-color:#10b98166!important}
 /* THEME_OVERRIDES_END свечной */
 </style>
+
+<style id="studio-photo-fit">
+.studio-photo-backdrop{position:absolute;inset:7px;border-radius:50%;overflow:hidden;z-index:1;background:center/cover no-repeat url("https://tarologprizma.ru/photo-1f12cb7b45d44c0b919fe4716f8d0bd5.jpg");filter:blur(8px);opacity:.85;pointer-events:none}
+.hero-img #psychicImage{box-sizing:border-box!important;object-fit:contain!important;object-position:center!important;padding:12%!important;background:transparent!important}
+</style>
 </head>
 <body>
 <div class="sticky-messengers" id="stickyMessengers">
@@ -629,7 +634,7 @@ h1{background:linear-gradient(135deg,#ffffff,#10b981 50%,#059669);-webkit-backgr
 </div>
 <div>
 <div class="hero-img">
-<img alt="Портрет: гадалка" id="psychicImage" src="https://raw.githubusercontent.com/antomimpuls/tarologprizma.ru/main/Screenshot_26.png"/>
+<span class="studio-photo-backdrop" aria-hidden="true"></span><img alt="Портрет: гадалка" id="psychicImage" src="https://tarologprizma.ru/photo-1f12cb7b45d44c0b919fe4716f8d0bd5.jpg"/>
 <div aria-hidden="true" class="zodiac-halo">
 <svg class="zodiac-svg" viewbox="0 0 520 520">
 <circle class="zodiac-ring outer" cx="260" cy="260" r="214"></circle>
